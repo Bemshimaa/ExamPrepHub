@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+examprep.db
+.env
+venv/
+.venv/
+
+# Node / React Native
+node_modules/
+.expo/
+dist/
+build/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
